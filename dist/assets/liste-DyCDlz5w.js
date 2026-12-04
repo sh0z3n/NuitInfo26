@@ -1,0 +1,1 @@
+export{t as INVENTIONS}from"./liste-DmwGQvsE.js";

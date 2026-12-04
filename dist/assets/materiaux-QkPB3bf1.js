@@ -1,0 +1,1 @@
+export{t as NOMS_MATERIAUX,n as copieMateriau,r as materiau,i as texture}from"./materiaux-DbdE-BwR.js";
